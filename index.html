@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مساعد تسويق ذكي لإنشاء أفكار الحملات والمنشورات وتحليل الجمهور.">
+  <title>Smart AI Marketing Assistant</title>
+  <style>
+    :root {
+      --bg: #0b1020; --panel: #141c31; --panel2: #1b2742;
+      --text: #f4f7ff; --muted: #aab6d1; --accent: #7c9cff;
+      --accent2: #55d6be; --line: rgba(255,255,255,.10);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Tahoma, Arial, sans-serif; color: var(--text);
+      background: radial-gradient(circle at top right, #1d2b50 0, var(--bg) 48%);
+      line-height: 1.7;
+    }
+    .container { width: min(1100px, 92%); margin: auto; }
+    header { padding: 26px 0 18px; border-bottom: 1px solid var(--line); }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .brand { font-size: 1.15rem; font-weight: 800; letter-spacing:.2px; }
+    .brand span { color: var(--accent2); }
+    .tag { color: var(--muted); font-size:.9rem; }
+    .hero { padding: 48px 0 30px; display:grid; grid-template-columns:1.3fr .7fr; gap:25px; align-items:center; }
+    h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height:1.2; margin:0 0 16px; }
+    h1 em { color:var(--accent2); font-style:normal; }
+    .lead { color:var(--muted); max-width:680px; margin:0 0 22px; }
+    .hero-card, .card { background:rgba(20,28,49,.88); border:1px solid var(--line); border-radius:20px; padding:22px; box-shadow:0 18px 45px rgba(0,0,0,.18); }
+    .hero-card { background:linear-gradient(145deg, #24365d, #17223d); }
+    .metric { display:flex; justify-content:space-between; padding:11px 0; border-bottom:1px solid var(--line); }
+    .metric:last-child { border:0; }
+    .metric b { color:var(--accent2); }
+    .actions { display:flex; gap:10px; flex-wrap:wrap; }
+    button {
+      border:0; border-radius:12px; padding:12px 18px; cursor:pointer;
+      color:#081326; background:var(--accent2); font-weight:800; font-size:.95rem;
+    }
+    button.secondary { background:#2a3859; color:var(--text); border:1px solid var(--line); }
+    button:hover { filter:brightness(1.08); transform:translateY(-1px); }
+    main { padding:20px 0 55px; }
+    .section-title { margin:26px 0 14px; font-size:1.45rem; }
+    .grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; }
+    label { display:block; color:var(--muted); font-size:.9rem; margin:10px 0 6px; }
+    input, select, textarea {
+      width:100%; padding:12px 13px; border-radius:11px; border:1px solid var(--line);
+      background:#0e172b; color:var(--text); font:inherit; outline:none;
+    }
+    input:focus, select:focus, textarea:focus { border-color:var(--accent); }
+    textarea { min-height:105px; resize:vertical; }
+    .form-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .result { margin-top:16px; padding:16px; border-radius:13px; background:#0d172b; border:1px solid var(--line); min-height:70px; white-space:pre-wrap; }
+    .result strong { color:var(--accent2); }
+    .hint { color:var(--muted); font-size:.83rem; }
+    .pill { display:inline-block; color:var(--accent2); background:rgba(85,214,190,.1); padding:4px 10px; border-radius:30px; font-size:.8rem; }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px; }
+    .feature { padding:16px; border:1px solid var(--line); border-radius:15px; background:rgba(20,28,49,.65); }
+    .feature b { display:block; margin-bottom:5px; }
+    footer { border-top:1px solid var(--line); padding:20px 0; color:var(--muted); text-align:center; font-size:.85rem; }
+    @media(max-width:760px) {
+      .hero, .grid { grid-template-columns:1fr; }
+      .features { grid-template-columns:1fr; }
+      .form-row { grid-template-columns:1fr; }
+      .hero { padding-top:30px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container top">
+    <div class="brand">SMART <span>MARKETING</span> AI</div>
+    <div class="tag">مساعدك الذكي للتسويق الرقمي</div>
+  </div>
+</header>
+
+<section class="container hero">
+  <div>
+    <span class="pill">مشروع تطبيقي في الذكاء الاصطناعي والتسويق</span>
+    <h1>حوّل فكرتك إلى <em>حملة تسويقية</em> واضحة</h1>
+    <p class="lead">أداة تجريبية تساعد أصحاب المشاريع على توليد أفكار إعلانية، كتابة منشورات للسوشيال ميديا، وفهم الجمهور المستهدف من خلال مدخلات بسيطة.</p>
+    <div class="actions">
+      <button onclick="document.getElementById('campaign').scrollIntoView({behavior:'smooth'})">ابدأ إنشاء حملة</button>
+      <button class="secondary" onclick="document.getElementById('analysis').scrollIntoView({behavior:'smooth'})">حلّل الجمهور</button>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3>لوحة المشروع</h3>
+    <div class="metric"><span>إنشاء محتوى إعلاني</span><b>✓</b></div>
+    <div class="metric"><span>اقتراح الجمهور المستهدف</span><b>✓</b></div>
+    <div class="metric"><span>أفكار لتحسين الحملة</span><b>✓</b></div>
+    <p class="hint">نسخة تعليمية تعمل داخل المتصفح ولا تحتاج إلى تسجيل دخول.</p>
+  </div>
+</section>
+
+<main class="container">
+  <h2 class="section-title">1. مولّد الحملات الإعلانية</h2>
+  <section class="card" id="campaign">
+    <p class="hint">أدخل معلومات مشروعك لتحصل على نموذج حملة قابل للتعديل.</p>
+    <div class="form-row">
+      <div>
+        <label for="business">اسم المشروع أو المنتج</label>
+        <input id="business" placeholder="مثال: متجر لمسة للأزياء">
+      </div>
+      <div>
+        <label for="product">نوع المنتج</label>
+        <select id="product">
+          <option value="ملابس وأزياء">ملابس وأزياء</option>
+          <option value="مطعم أو مقهى">مطعم أو مقهى</option>
+          <option value="منتجات تجميل">منتجات تجميل</option>
+          <option value="خدمات تعليمية">خدمات تعليمية</option>
+          <option value="منتج أو خدمة أخرى">منتج أو خدمة أخرى</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <div>
+        <label for="goal">هدف الحملة</label>
+        <select id="goal">
+          <option>زيادة المبيعات</option><option>زيادة الوعي بالعلامة التجارية</option>
+          <option>زيادة المتابعين والتفاعل</option><option>التعريف بمنتج جديد</option>
+        </select>
+      </div>
+      <div>
+        <label for="platform">منصة النشر</label>
+        <select id="platform">
+          <option>Instagram</option><option>Facebook</option><option>TikTok</option><option>جميع المنصات</option>
+        </select>
+      </div>
+    </div>
+    <label for="audience">وصف الجمهور (اختياري)</label>
+    <input id="audience" placeholder="مثال: شباب وشابات من عمر 18 إلى 30">
+    <div class="actions" style="margin-top:15px">
+      <button onclick="generateCampaign()">أنشئ الحملة</button>
+      <button class="secondary" onclick="copyResult('campaignResult')">انسخ النتيجة</button>
+    </div>
+    <div class="result" id="campaignResult" aria-live="polite">ستظهر الحملة هنا بعد الضغط على «أنشئ الحملة».</div>
+  </section>
+
+  <h2 class="section-title" id="analysis">2. محلّل الجمهور المستهدف</h2>
+  <section class="card">
+    <p class="hint">تحليل إرشادي مبسّط اعتماداً على نوع المنتج والهدف الذي تختاره.</p>
+    <div class="form-row">
+      <div>
+        <label for="analysisProduct">نوع النشاط</label>
+        <select id="analysisProduct">
+          <option value="الأزياء والملابس">الأزياء والملابس</option>
+          <option value="المطاعم والمقاهي">المطاعم والمقاهي</option>
+          <option value="التجميل والعناية">التجميل والعناية</option>
+          <option value="التعليم والتدريب">التعليم والتدريب</option>
+          <option value="الخدمات العامة">الخدمات العامة</option>
+        </select>
+      </div>
+      <div>
+        <label for="budget">الميزانية اليومية التقريبية</label>
+        <select id="budget">
+          <option value="منخفضة">منخفضة</option><option value="متوسطة">متوسطة</option><option value="مرتفعة">مرتفعة</option>
+        </select>
+      </div>
+    </div>
+    <div class="actions" style="margin-top:15px">
+      <button onclick="analyzeAudience()">حلّل الجمهور</button>
+      <button class="secondary" onclick="copyResult('analysisResult')">انسخ النتيجة</button>
+    </div>
+    <div class="result" id="analysisResult" aria-live="polite">ستظهر التوصيات هنا.</div>
+  </section>
+
+  <h2 class="section-title">3. مميزات المشروع</h2>
+  <div class="features">
+    <div class="feature"><b>✍️ كتابة المحتوى</b><span class="hint">اقتراح نص إعلاني جاهز للتعديل والنشر.</span></div>
+    <div class="feature"><b>🎯 فهم الجمهور</b><span class="hint">توصيات أولية حول الفئة والمنصة المناسبة.</span></div>
+    <div class="feature"><b>📈 تحسين التسويق</b><span class="hint">أفكار عملية لتطوير الحملة وقياس أدائها.</span></div>
+  </div>
+  <p class="hint" style="margin-top:18px">ملاحظة أكاديمية: هذه نسخة تجريبية تعليمية تستخدم قوالب وقواعد JavaScript، وليست متصلة بنموذج ذكاء اصطناعي خارجي. يمكن تطويرها لاحقاً بربط واجهة API آمنة.</p>
+</main>
+
+<footer>
+  <div class="container">Smart AI Marketing Assistant · مشروع تعليمي</div>
+</footer>
+
+<script>
+  function generateCampaign() {
+    const business = document.getElementById('business').value.trim() || 'مشروعك';
+    const product = document.getElementById('product').value;
+    const goal = document.getElementById('goal').value;
+    const platform = document.getElementById('platform').value;
+    const audience = document.getElementById('audience').value.trim() || 'الأشخاص المهتمون بهذا النوع من المنتجات';
+    const text = `الحملة التسويقية: ${business}\n\nنوع النشاط: ${product}\nالهدف: ${goal}\nمنصة النشر: ${platform}\nالجمهور المقترح: ${audience}\n\nالنص الإعلاني المقترح:\nاكتشفوا التميّز مع ${business}! ✨ اختر ما يناسبك واستمتع بتجربة مميزة وجودة نهتم بتفاصيلها. تابعونا لمعرفة أحدث العروض والتحديثات.\n\nدعوة لاتخاذ إجراء:\nراسلنا الآن لمعرفة التفاصيل!\n\nأفكار للمحتوى:\n1. صورة أو فيديو قصير يوضح المنتج أو الخدمة.\n2. منشور يشرح فائدة المنتج بطريقة بسيطة.\n3. سؤال تفاعلي أو استطلاع رأي للمتابعين.\n\nمؤشرات قياس الأداء:\n- عدد الوصول والمشاهدات.\n- معدل التفاعل (الإعجابات والتعليقات والمشاركات).\n- عدد الرسائل أو الطلبات الناتجة عن الحملة.\n\nملاحظة: هذا اقتراح أولي؛ عدّل النص ليتوافق مع المنتج الحقيقي وتفاصيل العرض.`;
+    document.getElementById('campaignResult').textContent = text;
+  }
+
+  function analyzeAudience() {
+    const type = document.getElementById('analysisProduct').value;
+    const budget = document.getElementById('budget').value;
+    const recommendations = {
+      'الأزياء والملابس': 'ابدأ باختبار شرائح مهتمة بالموضة والتسوق، واستخدم صوراً واضحة وفيديوهات تنسيق الملابس.',
+      'المطاعم والمقاهي': 'استهدف أشخاصاً في المنطقة الجغرافية القريبة، واعرض صور المنتجات وقائمة الأسعار وساعات العمل.',
+      'التجميل والعناية': 'ركّز على المهتمين بالعناية الشخصية، وقدّم شرحاً واضحاً للمكونات وطريقة الاستخدام دون وعود طبية.',
+      'التعليم والتدريب': 'استهدف الطلاب والمهتمين بتطوير مهاراتهم، واستخدم محتوى يوضح ما سيتعلمه المشترك.',
+      'الخدمات العامة': 'حدد المشكلة التي تحلها الخدمة، ثم اختبر شرائح مختلفة بحسب الحاجة والموقع.'
+    };
+    const budgetTip = {
+      'منخفضة': 'ابدأ بمحتوى عضوي وتجربة إعلان صغيرة، ثم زد الإنفاق على الإعلان الأفضل أداءً.',
+      'متوسطة': 'قسّم الميزانية بين اختبار أكثر من تصميم ومقارنة النتائج قبل التوسع.',
+      'مرتفعة': 'اختبر جماهير وتصاميم متعددة، واحتفظ بجزء من الميزانية لتحسين الحملة بناءً على النتائج.'
+    };
+    document.getElementById('analysisResult').textContent =
+      `النشاط: ${type}\n\nالجمهور المقترح:\n${recommendations[type]}\n\nتوصية الميزانية (${budget}):\n${budgetTip[budget]}\n\nمقاييس يُنصح بمتابعتها:\n1. الوصول إلى الجمهور.\n2. معدل النقر والتفاعل.\n3. تكلفة الحصول على عميل محتمل.\n4. عدد المبيعات أو الاستفسارات.\n\nتنبيه: هذه توصيات عامة وليست نتيجة تحليل بيانات فعلية. اختبرها وقارن النتائج الحقيقية.`;
+  }
+
+  async function copyResult(id) {
+    const text = document.getElementById(id).innerText;
+    try {
+      await navigator.clipboard.writeText(text);
+      alert('تم نسخ النتيجة!');
+    } catch {
+      alert('تعذّر النسخ تلقائياً. حدّد النص وانسخه يدوياً.');
+    }
+  }
+</script>
+</body>
+</html>
